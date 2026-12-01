@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Internetowa galeria malarstwa współczesnego | Postmoderna</title>
+<meta name="description" content="Postmoderna - internetowa galeria malarstwa współczesnego. Obrazy, akwarele i prace na papierze artystów uznanych i młodych twórców, doradztwo przy tworzeniu kolekcji. Tel. +48 535 364 555.">
+<link rel="canonical" href="https://postmoderna.pl/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#620A12">
+<meta property="og:title" content="Postmoderna - internetowa galeria malarstwa współczesnego">
+<meta property="og:description" content="Prace artystów uznanych i młodych twórców. Doradztwo przy tworzeniu kolekcji.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://postmoderna.pl/img/hero-1000.webp">
+<link rel="preload" as="image" type="image/webp" href="img/hero-1000.webp" imagesrcset="img/hero-640.webp 640w, img/hero-1000.webp 1000w, img/hero-1500.webp 1500w" imagesizes="(min-width: 900px) 50vw, 100vw" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/jost-rdzen.woff2" crossorigin>
+<style>
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026,U+20AC}
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+/* kolory z logo: bordo kwadratu #620A12, pomarańcz okienka #FF7D00 */
+:root{--b:#620A12;--b2:#7A060D;--bd:#3B060C;--bdd:#22030A;--o:#FF7D00;--o2:#E86F00;--txt:#1C1416;--muted:#5A4F52;--grey:#F3F2F4;--line:#E2DEE0;--w:1260px;--f:Jost,"Futura","Century Gothic",system-ui,sans-serif;--hh:72px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:var(--hh)}
+body{margin:0;background:#fff;color:var(--txt);font:400 17px/1.65 var(--f);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:500;letter-spacing:-.005em;line-height:1.12}
+h2{font-size:clamp(30px,3.6vw,46px);color:var(--bd)}
+h3{font-size:22px}
+p{margin:0 0 14px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.sec{padding:104px 0}
+.grey{background:var(--grey)}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px}
+.head p{max-width:560px;color:var(--muted);font-size:18px;margin:14px 0 0}
+/* znak "rama w ramie" z logo */
+.rama{width:34px;height:34px;flex:none;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 26px;font:500 17px/1 var(--f);letter-spacing:.02em;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-o{background:var(--o);color:var(--bdd)}
+.btn-o:hover{background:#FF9126}
+.btn-o i{width:12px;height:12px;border:2px solid currentColor;flex:none}
+.btn-w{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-w:hover{background:#fff;color:var(--bd)}
+.btn-b{background:var(--b);color:#fff}
+.btn-b:hover{background:var(--bd)}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+
+/* nagłówek */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:var(--hh)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:40px;height:40px}
+.logo span{display:flex;flex-direction:column;line-height:1}
+.logo b{font-weight:500;font-size:21px;letter-spacing:.2em;color:var(--b)}
+.logo b em{font-style:normal;color:var(--o2)}
+.logo small{font-size:10.5px;letter-spacing:.06em;color:var(--b);margin-top:5px}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{text-decoration:none;font-size:16px;color:var(--txt);padding:6px 0;border-bottom:1.5px solid transparent}
+.nav a:hover{border-color:var(--o)}
+.nav a.on{border-color:var(--b);color:var(--b)}
+.nav .tel{font-weight:500;color:var(--b);border:1.5px solid var(--b);padding:9px 16px}
+.nav .tel:hover{background:var(--b);color:#fff}
+.burger{display:none;width:48px;height:48px;border:0;background:none;padding:12px;cursor:pointer;color:var(--b)}
+.burger span{display:block;height:2px;background:currentColor;margin:6px 0;transition:transform .2s,opacity .2s}
+.menu-open .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:calc(100svh - var(--hh) - 1px);background:var(--bd);color:#fff}
+.hero-txt{order:-1;position:relative;display:flex;flex-direction:column;justify-content:center;padding:64px 64px 64px max(28px,calc((100vw - var(--w))/2 + 28px));overflow:hidden}
+.hero-txt .deko{position:absolute;right:-150px;bottom:-150px;width:360px;height:360px;opacity:.12;pointer-events:none}
+.hero h1{font-size:clamp(38px,3.7vw,62px);max-width:620px;position:relative}
+.hero .lead{font-size:clamp(18px,1.35vw,21px);line-height:1.6;color:#F1E6E7;max-width:520px;margin:24px 0 0;position:relative}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;position:relative}
+.hero-img{position:relative;overflow:hidden;background:#d9a26b}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.podpis{position:absolute;right:0;bottom:0;background:#fff;color:var(--txt);font-size:14px;line-height:1.45;padding:14px 20px;max-width:330px}
+.podpis b{font-weight:500;color:var(--b)}
+
+/* karty prac w passe-partout */
+.track{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 28px 8px;margin:0 -28px;cursor:grab;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.track.drag a{pointer-events:none}
+.praca{flex:0 0 340px;scroll-snap-align:start;text-decoration:none}
+.pp{background:#fff;border:1px solid var(--line);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:34px;position:relative}
+.pp::after{content:"";position:absolute;inset:12px;border:1px solid #EFEBEC;pointer-events:none}
+.pp img{max-height:100%;width:auto;box-shadow:0 1px 3px rgba(34,3,10,.18);transition:transform .35s ease}
+.praca:hover .pp img{transform:scale(1.025)}
+.opis{padding:16px 2px 0;font-size:15px;line-height:1.5;color:var(--muted)}
+.opis b{display:block;font-weight:500;font-size:17px;color:var(--txt)}
+.opis i{font-style:normal;color:var(--txt)}
+.opis .nr{display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:14px}
+.opis .nr span:last-child{color:var(--b);font-weight:500}
+.strz{display:flex;gap:10px}
+.strz button{width:52px;height:52px;border:1.5px solid var(--b);background:#fff;color:var(--b);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.strz button:hover{background:var(--b);color:#fff}
+.strz svg{width:20px;height:20px}
+
+/* artyści - jedyna ciemna sekcja */
+.dark{background:var(--bd);color:#fff}
+.dark h2{color:#fff}
+.dark .head p{color:#E3D3D5}
+.art{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.art article{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:start}
+.art .pp{border:0;padding:18px}
+.art .pp::after{inset:6px}
+.art h3{color:#fff;margin-bottom:12px}
+.art p{color:#E8DCDE;font-size:16px}
+.art a.wiecej{color:var(--o);text-decoration:none;font-weight:500;border-bottom:1.5px solid currentColor}
+.lista{margin-top:64px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18);color:#E3D3D5;font-size:16px;line-height:1.9}
+.lista b{color:#fff;font-weight:500;margin-right:8px}
+
+/* kolekcja */
+.kol{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:center}
+.kol .pp{aspect-ratio:auto;padding:44px}
+.kol h3{color:var(--bd);font-size:26px;margin-bottom:12px}
+.kol .blok+.blok{margin-top:36px;padding-top:36px;border-top:1px solid var(--line)}
+.kol p{color:var(--muted)}
+
+/* o galerii */
+.cytat{max-width:980px}
+.cytat blockquote{margin:0;font-size:clamp(28px,3.2vw,42px);line-height:1.25;color:var(--bd);font-weight:400}
+.cytat .dalej{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;color:var(--muted)}
+
+/* kontakt */
+.kon{display:grid;grid-template-columns:5fr 6fr;gap:72px}
+.dane p{margin:0 0 6px}
+.dane .duzy{font-size:26px;color:var(--b);font-weight:500;text-decoration:none;display:inline-block;margin:18px 0 4px}
+.dane .adr{margin-top:22px;color:var(--muted)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;padding:32px;border:1px solid var(--line)}
+form label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
+form .full{grid-column:1/-1}
+input,textarea{font:inherit;font-size:16px;color:var(--txt);border:1px solid #CFC8CB;padding:13px 14px;background:#fff;border-radius:0}
+input:focus,textarea:focus{outline:2px solid var(--o);outline-offset:0;border-color:var(--o)}
+textarea{min-height:120px;resize:vertical}
+.ok{grid-column:1/-1;margin:0;color:var(--b);font-weight:500}
+
+/* stopka */
+.stopka{background:var(--bdd);color:#CDBFC2;padding:56px 0 30px;font-size:15px}
+.st-g{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px}
+.stopka h4{margin:0 0 10px;color:#fff;font-weight:500;font-size:16px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.stopka ul{list-style:none;margin:0;padding:0;line-height:2}
+.st-d{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:14px}
+
+/* znak Wylinki */
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1100px){
+  .nav{gap:20px}.nav a{font-size:15px}
+  .art{grid-template-columns:1fr;gap:48px}
+}
+@media (max-width:899px){
+  :root{--hh:62px}
+  .wrap{padding:0 20px}
+  .sec{padding:72px 0}
+  .logo svg{width:34px;height:34px}
+  .logo b{font-size:18px}
+  .logo small{font-size:9.5px}
+  .burger{display:block}
+  .nav{position:fixed;inset:var(--hh) 0 auto;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px 20px 24px;border-bottom:1px solid var(--line);transform:translateY(-110%);visibility:hidden;transition:transform .25s,visibility .25s;z-index:-1}
+  .menu-open .nav{transform:none;visibility:visible}
+  .nav a{font-size:19px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav a.on{border-bottom-color:var(--line)}
+  .nav .tel{margin-top:16px;text-align:center;border:1.5px solid var(--b)}
+  /* telefon: praca na cały ekran, tekst na dole */
+  .hero{display:flex;flex-direction:column;justify-content:flex-end;min-height:calc(100svh - var(--hh) - 1px);background:var(--bd)}
+  .hero-img{position:absolute;inset:0}
+  .hero-img img{object-position:50% 50%}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(34,3,10,0) 22%,rgba(34,3,10,.55) 48%,rgba(34,3,10,.9) 72%,rgba(34,3,10,.96) 100%)}
+  .podpis{display:none}
+  .hero-txt{padding:120px 20px 26px;overflow:visible}
+  .hero-txt .deko{display:none}
+  .hero h1{font-size:clamp(31px,8.6vw,40px)}
+  .hero .lead{font-size:17px;line-height:1.5;margin-top:14px}
+  .hero .cta{margin-top:24px;gap:10px}
+  .hero .cta .btn{flex:1 1 100%;min-height:52px}
+  .head{flex-direction:column;align-items:flex-start;margin-bottom:30px}
+  .praca{flex-basis:78vw;max-width:340px}
+  .track{gap:18px;padding:4px 20px 8px;margin:0 -20px;scroll-padding-left:20px}
+  .strz{display:none}
+  .art article{grid-template-columns:1fr;gap:20px}
+  .art .pp{max-width:320px}
+  .lista{margin-top:48px}
+  .kol,.kon{grid-template-columns:1fr;gap:40px}
+  .kol .pp{padding:26px}
+  .cytat .dalej{grid-template-columns:1fr;gap:0;margin-top:28px}
+  form{grid-template-columns:1fr;padding:22px}
+  .st-g{grid-template-columns:1fr 1fr}
+  .st-g>div:first-child{grid-column:1/-1}
+}
+@media (max-width:380px){
+  .hero h1{font-size:29px}
+  .hero .lead{font-size:16px}
+  .hero-txt{padding-bottom:20px}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ArtGallery","name":"Postmoderna - internetowa galeria malarstwa","url":"https://postmoderna.pl/","telephone":"+48 535 364 555","email":"kontakt@postmoderna.pl","image":"https://postmoderna.pl/img/hero-1000.webp","address":{"@type":"PostalAddress","streetAddress":"ul. Broniewskiego 42","postalCode":"27-400","addressLocality":"Ostrowiec Świętokrzyski","addressCountry":"PL"}}
+</script>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#" aria-label="Postmoderna - strona główna">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4E0710"/><stop offset="1" stop-color="#9A1118"/></linearGradient></defs>
+        <rect width="100" height="100" fill="url(#lg)"/>
+        <path d="M14 100V14h72v72H40" fill="none" stroke="#fff" stroke-width="3"/>
+        <path d="M27 100V27h46v44H40v29" fill="none" stroke="#fff" stroke-width="3"/>
+        <rect x="42" y="37" width="21" height="14" fill="#FF7D00"/>
+      </svg>
+      <span><b>POST<em>MODERNA</em></b><small>INTERNETOWA GALERIA MALARSTWA</small></span>
+    </a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#prace" class="on">Obrazy</a>
+      <a href="#artysci">Artyści</a>
+      <a href="#kolekcja">Inkografie i serigrafie</a>
+      <a href="#galeria">O galerii</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="tel" href="tel:+48535364555">535 364 555</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-img">
+    <img src="img/hero-1000.webp" srcset="img/hero-640.webp 640w, img/hero-1000.webp 1000w, img/hero-1500.webp 1500w" sizes="(min-width: 900px) 50vw, 100vw" width="1500" height="1941" alt="Jarosław Filipek, Synthesis B 44 - akwarela w odcieniach pomarańczu i ochry z ciemną chmurą u góry" fetchpriority="high">
+    <p class="podpis"><b>Jarosław Filipek</b>, Synthesis B 44<br>akwarela/papier, 34 x 44 cm, nr kat. 540</p>
+  </div>
+  <div class="hero-txt">
+    <svg class="deko" viewBox="0 0 100 100" aria-hidden="true"><path d="M14 100V14h72v72H40M27 100V27h46v44H40v29" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="2" y="2" width="96" height="96" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+    <h1>Internetowa galeria malarstwa współczesnego</h1>
+    <p class="lead">Obrazy, akwarele i prace na papierze artystów o ugruntowanej pozycji oraz młodych twórców, którzy wyróżniają się na tle aktualnych trendów. Większość prac należy do galerii.</p>
+    <div class="cta">
+      <a class="btn btn-o" href="#prace"><i></i>Zobacz obrazy</a>
+      <a class="btn btn-w" href="tel:+48535364555">Zadzwoń: 535 364 555</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="prace">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <svg class="rama" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" fill="none" stroke="#620A12" stroke-width="2"/><rect x="8" y="8" width="18" height="18" fill="none" stroke="#620A12" stroke-width="2"/><rect x="13" y="13" width="8" height="8" fill="#FF7D00"/></svg>
+        <h2>Nowe prace w galerii</h2>
+        <p>Każda praca ma numer katalogowy. Wystarczy podać go w wiadomości, a odpowiemy z ceną i szczegółami oprawy.</p>
+      </div>
+      <div class="strz">
+        <button type="button" data-dir="-1" aria-label="Poprzednie prace"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 3 6 10l7 7"/></svg></button>
+        <button type="button" data-dir="1" aria-label="Następne prace"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m7 3 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="track" id="track">
+      <a class="praca" href="#kontakt" data-nr="553"><div class="pp"><img src="img/p553.webp" width="900" height="635" loading="lazy" alt="Jarosław Filipek, Strumień w Sudetach, akwarela"></div><div class="opis"><b>Jarosław Filipek</b><i>Krajobrazy polskie D 14. Strumień w Sudetach</i><br>akwarela/papier, 24 x 34 cm, w passe-partout<div class="nr"><span>nr kat. 553</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="552"><div class="pp"><img src="img/p552.webp" width="900" height="900" loading="lazy" alt="Jarosław Filipek, Fractal Landscape 05, olej i akryl na płótnie"></div><div class="opis"><b>Jarosław Filipek</b><i>Fractal Landscape 05</i><br>olej, akryl, technika własna/płótno, 70 x 70 cm<div class="nr"><span>nr kat. 552</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="549"><div class="pp"><img src="img/p549.webp" width="900" height="900" loading="lazy" alt="Jan Astner, Voluptuous Cathedral 20 F, technika własna na papierze"></div><div class="opis"><b>Jan Astner</b><i>Voluptuous Cathedral 20 F</i><br>technika własna/papier, 32 x 32 cm<div class="nr"><span>nr kat. 549</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="548"><div class="pp"><img src="img/p548.webp" width="900" height="643" loading="lazy" alt="Jan Astner, Coincidences 26, rysunek tuszem"></div><div class="opis"><b>Jan Astner</b><i>Coincidences 26</i><br>tusz/papier, 25 x 35 cm, w passe-partout<div class="nr"><span>nr kat. 548</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="541"><div class="pp"><img src="img/p541.webp" width="900" height="696" loading="lazy" alt="Jarosław Filipek, Synthesis B 52, akwarela w błękitach"></div><div class="opis"><b>Jarosław Filipek</b><i>Synthesis B 52</i><br>akwarela/papier, 33 x 43 cm, w passe-partout<div class="nr"><span>nr kat. 541</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="526"><div class="pp"><img src="img/p526.webp" width="505" height="729" loading="lazy" alt="Dariusz Jasiczak, Wariat i dziewczyna, olej na płótnie"></div><div class="opis"><b>Dariusz Jasiczak</b><i>Wariat i dziewczyna</i><br>olej/płótno, 55 x 38 cm<div class="nr"><span>nr kat. 526</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="539"><div class="pp"><img src="img/p539.webp" width="900" height="900" loading="lazy" alt="Jan Astner, Voluptuous Cathedral 29 F"></div><div class="opis"><b>Jan Astner</b><i>Voluptuous Cathedral 29 F</i><br>technika własna/papier, 32 x 32 cm<div class="nr"><span>nr kat. 539</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="546"><div class="pp"><img src="img/p546.webp" width="675" height="900" loading="lazy" alt="Jarosław Filipek, Fractal Landscape 12, akryl na desce"></div><div class="opis"><b>Jarosław Filipek</b><i>Fractal Landscape 12</i><br>akryl/deska, 60 x 80 cm<div class="nr"><span>nr kat. 546</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="533"><div class="pp"><img src="img/p533.webp" width="700" height="496" loading="lazy" alt="Evgenia Muzheva, bez tytułu, akryl i ołówek na papierze"></div><div class="opis"><b>Evgenia Muzheva</b><i>bez tytułu</i><br>akryl, ołówek/papier, 31 x 56 cm<div class="nr"><span>nr kat. 533</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="534"><div class="pp"><img src="img/p534.webp" width="600" height="600" loading="lazy" alt="Jan Astner, Voluptuous Towns - Figueres, akryl na płótnie"></div><div class="opis"><b>Jan Astner</b><i>Voluptuous Towns - Figueres</i><br>akryl/płótno, 50 x 50 cm<div class="nr"><span>nr kat. 534</span><span>Zapytaj o pracę</span></div></div></a>
+      <a class="praca" href="#kontakt" data-nr="545"><div class="pp"><img src="img/p545.webp" width="900" height="627" loading="lazy" alt="Jarosław Filipek, Polna droga na skraju lasu, akwarela"></div><div class="opis"><b>Jarosław Filipek</b><i>Krajobraz polski 47. Polna droga na skraju lasu</i><br>akwarela/papier, 23 x 33 cm, w passe-partout<div class="nr"><span>nr kat. 545</span><span>Zapytaj o pracę</span></div></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="artysci">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <svg class="rama" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" fill="none" stroke="#fff" stroke-width="2"/><rect x="8" y="8" width="18" height="18" fill="none" stroke="#fff" stroke-width="2"/><rect x="13" y="13" width="8" height="8" fill="#FF7D00"/></svg>
+        <h2>Artyści galerii</h2>
+        <p>Uznani malarze obok młodych twórców. Przy każdym artyście biogram i wszystkie jego prace dostępne w galerii.</p>
+      </div>
+    </div>
+    <div class="art">
+      <article>
+        <div class="pp"><img src="img/p551.webp" width="900" height="900" loading="lazy" alt="Jarosław Filipek, Fractal Landscape C 02"></div>
+        <div>
+          <h3>Jarosław Filipek</h3>
+          <p>Ukończył architekturę na Politechnice Warszawskiej oraz warszawską Akademię Sztuk Pięknych. Głównym motywem jego cyklu akwarel Synthesis jest horyzont: pejzaże proste w formie, wyjątkowe w kolorystyce. W cyklu Pejzaże fraktalne buduje obraz kolorem i fakturą mas plastycznych.</p>
+          <a class="wiecej" href="#prace">Prace artysty</a>
+        </div>
+      </article>
+      <article>
+        <div class="pp"><img src="img/p537.webp" width="900" height="643" loading="lazy" alt="Jan Astner, Coincidences 20, rysunek tuszem"></div>
+        <div>
+          <h3>Jan Astner</h3>
+          <p>Architekt po Politechnice Warszawskiej, studiował też na University of Detroit Mercy, magister sztuki warszawskiej ASP. W 2015 roku wrócił do malarstwa. Mieszka i tworzy w Izabelinie w Puszczy Kampinowskiej oraz w andaluzyjskim Jerez de la Frontera.</p>
+          <a class="wiecej" href="#prace">Prace artysty</a>
+        </div>
+      </article>
+    </div>
+    <p class="lista"><b>Także w galerii:</b> Adam Bakalarz, Hanna Bakuła, Natalia Bażowska, Miro Biały, Marta Bilecka-Dudzińska, Maciej Bohdanowicz, Beata Bugaj-Tomaszewska, Igor Buszkowski, Dariusz Jasiczak, Evgenia Muzheva i wielu innych.</p>
+  </div>
+</section>
+
+<section class="sec grey" id="kolekcja">
+  <div class="wrap kol">
+    <div class="pp"><img src="img/p550.webp" width="600" height="600" loading="lazy" alt="Jan Astner, Voluptuous Towns - Alacant, akryl na płótnie"></div>
+    <div>
+      <div class="blok">
+        <svg class="rama" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" fill="none" stroke="#620A12" stroke-width="2"/><rect x="8" y="8" width="18" height="18" fill="none" stroke="#620A12" stroke-width="2"/><rect x="13" y="13" width="8" height="8" fill="#FF7D00"/></svg>
+        <h3>Doradztwo przy tworzeniu kolekcji</h3>
+        <p>Rynek sztuki to jedna z najlepiej rozwijających się branż inwestycyjnych na świecie. Pomagamy zacząć kolekcję i ją rozwijać: dobrać artystów, techniki i formaty do Państwa wnętrza i zamierzeń.</p>
+      </div>
+      <div class="blok">
+        <h3>Inkografie i serigrafie</h3>
+        <p>Grafiki najwyższej jakości, sygnowane przez artystów. Piękno obrazu w połączeniu z sygnaturą artysty nadaje inkografii walor kolekcjonerski, a jej wartość z czasem rośnie. W tej technice od lat powstają prace znanych mistrzów w USA i Europie Zachodniej.</p>
+        <a class="btn btn-b" href="#kontakt">Zapytaj o kolekcję</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="galeria">
+  <div class="wrap cytat">
+    <svg class="rama" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" fill="none" stroke="#620A12" stroke-width="2"/><rect x="8" y="8" width="18" height="18" fill="none" stroke="#620A12" stroke-width="2"/><rect x="13" y="13" width="8" height="8" fill="#FF7D00"/></svg>
+    <blockquote>Jest rzeczą dowiedzioną, że dzieła sztuki wywierają wpływ na ludzi.</blockquote>
+    <div class="dalej">
+      <p>W ofercie galerii znajdą Państwo prace artystów uznanych, o ugruntowanej pozycji na rynku sztuki, i młodych twórców, których dokonania w szczególny sposób wyróżniają się na tle aktualnych trendów.</p>
+      <p>Działania galerii w dużej mierze obejmują promocję młodej sztuki. Większość prezentowanych prac stanowi własność galerii.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec grey" id="kontakt">
+  <div class="wrap kon">
+    <div class="dane">
+      <svg class="rama" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" fill="none" stroke="#620A12" stroke-width="2"/><rect x="8" y="8" width="18" height="18" fill="none" stroke="#620A12" stroke-width="2"/><rect x="13" y="13" width="8" height="8" fill="#FF7D00"/></svg>
+      <h2>Zapytaj o obraz</h2>
+      <p style="margin-top:14px;color:var(--muted)">Podaj numer katalogowy pracy albo opisz, czego szukasz. Odpowiemy z ceną i szczegółami.</p>
+      <a class="duzy" href="tel:+48535364555">+48 535 364 555</a>
+      <p><a href="mailto:kontakt@postmoderna.pl">kontakt@postmoderna.pl</a></p>
+      <p class="adr">Zuzanna Dorota Wojtas<br>ul. Broniewskiego 42<br>27-400 Ostrowiec Świętokrzyski</p>
+    </div>
+    <form id="form" novalidate>
+      <label>Imię i nazwisko<input name="imie" autocomplete="name"></label>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <label>Numer katalogowy pracy<input name="nr" id="nr" inputmode="numeric" placeholder="np. 540"></label>
+      <label>Telefon (opcjonalnie)<input name="tel" type="tel" autocomplete="tel"></label>
+      <label class="full">Wiadomość<textarea name="tresc"></textarea></label>
+      <div class="full"><button class="btn btn-b" type="submit">Wyślij zapytanie</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="stopka">
+  <div class="wrap">
+    <div class="st-g">
+      <div>
+        <h4>Postmoderna - internetowa galeria malarstwa</h4>
+        <p>Malarstwo współczesne, akwarele, rysunek, inkografie i serigrafie sygnowane przez artystów.</p>
+      </div>
+      <div>
+        <h4>Galeria</h4>
+        <ul><li><a href="#prace">Obrazy</a></li><li><a href="#artysci">Artyści</a></li><li><a href="#kolekcja">Inkografie i serigrafie</a></li><li><a href="#galeria">O galerii</a></li></ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul><li><a href="tel:+48535364555">+48 535 364 555</a></li><li><a href="mailto:kontakt@postmoderna.pl">kontakt@postmoderna.pl</a></li><li>Ostrowiec Świętokrzyski</li></ul>
+      </div>
+    </div>
+    <div class="st-d">
+      <span>© <span id="rok">2026</span> Postmoderna</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=postmoderna.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document,b=d.body,btn=d.querySelector('.burger');
+  d.getElementById('rok').textContent=new Date().getFullYear();
+  btn.addEventListener('click',function(){var o=b.classList.toggle('menu-open');btn.setAttribute('aria-expanded',o)});
+  d.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){b.classList.remove('menu-open');btn.setAttribute('aria-expanded','false')})});
+  // galeria: strzałki + przeciąganie myszą
+  var t=d.getElementById('track');
+  d.querySelectorAll('.strz button').forEach(function(x){x.addEventListener('click',function(){t.scrollBy({left:x.dataset.dir*368*2,behavior:'smooth'})})});
+  var down=false,sx=0,sl=0,moved=false;
+  t.addEventListener('mousedown',function(e){down=true;moved=false;sx=e.pageX;sl=t.scrollLeft});
+  window.addEventListener('mousemove',function(e){if(!down)return;var dx=e.pageX-sx;if(Math.abs(dx)>5){moved=true;t.classList.add('drag')}t.scrollLeft=sl-dx});
+  window.addEventListener('mouseup',function(){down=false;setTimeout(function(){t.classList.remove('drag')},0)});
+  t.addEventListener('dragstart',function(e){e.preventDefault()});
+  // numer katalogowy do formularza
+  t.querySelectorAll('.praca').forEach(function(a){a.addEventListener('click',function(e){if(moved){e.preventDefault();return}d.getElementById('nr').value=a.dataset.nr})});
+  // podgląd: formularz bez wysyłki
+  d.getElementById('form').addEventListener('submit',function(e){e.preventDefault();if(!this.querySelector('.ok')){var p=d.createElement('p');p.className='ok';p.textContent='To podgląd - w docelowej stronie wiadomość trafi na kontakt@postmoderna.pl.';this.appendChild(p)}});
+})();
+</script>
+</body>
+</html>
